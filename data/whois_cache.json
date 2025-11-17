@@ -1,0 +1,102 @@
+{
+    "45.157.234.132": {
+        "asn": "58212",
+        "asn_desc": "DATAFOREST, DE",
+        "isp": "DE-DATAFOREST-20190926"
+    },
+    "57.129.38.230": {
+        "asn": "16276",
+        "asn_desc": "OVH, FR",
+        "isp": "SD-LIM-fra1-lim3-sdagg27a-b-n93-2-2-LIM0310"
+    },
+    "85.195.206.223": {
+        "asn": "13030",
+        "asn_desc": "INIT7, CH",
+        "isp": "FIBER7-790RIE-NET"
+    },
+    "57.129.18.204": {
+        "asn": "16276",
+        "asn_desc": "OVH, FR",
+        "isp": "SD-LIM-LIM3-LIM0310-Maggie-infra002-1-2"
+    },
+    "45.157.234.148": {
+        "asn": "58212",
+        "asn_desc": "DATAFOREST, DE",
+        "isp": "DE-DATAFOREST-20190926"
+    },
+    "162.19.169.173": {
+        "asn": "16276",
+        "asn_desc": "OVH, FR",
+        "isp": "SD-LIM-fra1-lim3-sdagg17a-b-n93-1-2"
+    },
+    "45.157.234.84": {
+        "asn": "58212",
+        "asn_desc": "DATAFOREST, DE",
+        "isp": "DE-DATAFOREST-20190926"
+    },
+    "194.126.173.158": {
+        "asn": "29802",
+        "asn_desc": "HVC-AS, US",
+        "isp": "US-HIVELOCITY"
+    },
+    "78.46.92.172": {
+        "asn": "24940",
+        "asn_desc": "HETZNER-AS, DE",
+        "isp": "HETZNER-RZ-NBG-NET"
+    },
+    "185.80.30.102": {
+        "asn": "39392",
+        "asn_desc": "SUPERNETWORK _, CZ",
+        "isp": "CZ-HOSTUJTO-20200211"
+    },
+    "212.51.151.254": {
+        "asn": "13030",
+        "asn_desc": "INIT7, CH",
+        "isp": "FIBER7-790ADL-NET"
+    },
+    "46.4.66.178": {
+        "asn": "24940",
+        "asn_desc": "HETZNER-AS, DE",
+        "isp": "HETZNER-fsn1-dc5"
+    },
+    "94.130.133.51": {
+        "asn": "24940",
+        "asn_desc": "HETZNER-AS, DE",
+        "isp": "HETZNER-fsn1-dc4"
+    },
+    "185.107.57.65": {
+        "asn": "43350",
+        "asn_desc": "NFORCE, NL",
+        "isp": "NFORCE_ENTERTAINMENT"
+    },
+    "198.244.212.57": {
+        "asn": "16276",
+        "asn_desc": "OVH, FR",
+        "isp": "SD-ERI-lon1-eri1-sdagg26a-b-n93-1-2"
+    },
+    "103.241.50.249": {
+        "asn": "48314",
+        "asn_desc": "IP-PROJECTS, DE",
+        "isp": "DE-IP-PROJECTS-20130826"
+    },
+    "185.107.57.66": {
+        "asn": "43350",
+        "asn_desc": "NFORCE, NL",
+        "isp": "NFORCE_ENTERTAINMENT"
+    },
+    "198.244.229.228": {
+        "asn": "16276",
+        "asn_desc": "OVH, FR",
+        "isp": "SD-lon1-eri1-sdagg27a-b-n93-1-2"
+    },
+    "185.177.126.118": {
+        "asn": "49981",
+        "asn_desc": "WORLDSTREAM, NL",
+        "isp": "WORLDSTREAM"
+    },
+    "45.132.126.26": {
+        "asn": "200303",
+        "asn_desc": "LUMASERV LUMASERV GmbH, DE",
+        "isp": "DE-LUMASERV5-20190723"
+    }
+}

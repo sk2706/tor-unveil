@@ -1,0 +1,162 @@
+{
+    "45.157.234.132": {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
+        "lat": 50.1169,
+        "lon": 8.6837,
+        "asn": 58212,
+        "asn_org": "dataforest GmbH"
+    },
+    "57.129.38.230": {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
+        "lat": 50.1162,
+        "lon": 8.6693,
+        "asn": 16276,
+        "asn_org": "OVH SAS"
+    },
+    "85.195.206.223": {
+        "country": "Switzerland",
+        "city": "Zurich",
+        "lat": 47.3823,
+        "lon": 8.5397,
+        "asn": 13030,
+        "asn_org": "Init7 (Switzerland) Ltd."
+    },
+    "57.129.18.204": {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
+        "lat": 50.1162,
+        "lon": 8.6693,
+        "asn": 16276,
+        "asn_org": "OVH SAS"
+    },
+    "45.157.234.148": {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
+        "lat": 50.1169,
+        "lon": 8.6837,
+        "asn": 58212,
+        "asn_org": "dataforest GmbH"
+    },
+    "162.19.169.173": {
+        "country": "France",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821,
+        "asn": 16276,
+        "asn_org": "OVH SAS"
+    },
+    "45.157.234.84": {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
+        "lat": 50.1169,
+        "lon": 8.6837,
+        "asn": 58212,
+        "asn_org": "dataforest GmbH"
+    },
+    "194.126.173.158": {
+        "country": "The Netherlands",
+        "city": "Amsterdam",
+        "lat": 52.3759,
+        "lon": 4.8975,
+        "asn": 29802,
+        "asn_org": "HVC-AS"
+    },
+    "78.46.92.172": {
+        "country": "Germany",
+        "city": "Falkenstein",
+        "lat": 50.4777,
+        "lon": 12.3649,
+        "asn": 24940,
+        "asn_org": "Hetzner Online GmbH"
+    },
+    "185.80.30.102": {
+        "country": "Czechia",
+        "city": null,
+        "lat": 50.0848,
+        "lon": 14.4112,
+        "asn": 39392,
+        "asn_org": "SH.cz s.r.o."
+    },
+    "212.51.151.254": {
+        "country": "Switzerland",
+        "city": "Adliswil",
+        "lat": 47.3101,
+        "lon": 8.5266,
+        "asn": 13030,
+        "asn_org": "Init7 (Switzerland) Ltd."
+    },
+    "46.4.66.178": {
+        "country": "Germany",
+        "city": "Falkenstein",
+        "lat": 50.4777,
+        "lon": 12.3649,
+        "asn": 24940,
+        "asn_org": "Hetzner Online GmbH"
+    },
+    "94.130.133.51": {
+        "country": "Germany",
+        "city": "Falkenstein",
+        "lat": 50.4777,
+        "lon": 12.3649,
+        "asn": 24940,
+        "asn_org": "Hetzner Online GmbH"
+    },
+    "185.107.57.65": {
+        "country": "The Netherlands",
+        "city": null,
+        "lat": 52.3824,
+        "lon": 4.8995,
+        "asn": 43350,
+        "asn_org": "NForce Entertainment B.V."
+    },
+    "198.244.212.57": {
+        "country": "United Kingdom",
+        "city": "London",
+        "lat": 51.5081,
+        "lon": -0.1278,
+        "asn": 16276,
+        "asn_org": "OVH SAS"
+    },
+    "103.241.50.249": {
+        "country": "Germany",
+        "city": null,
+        "lat": 51.2993,
+        "lon": 9.491,
+        "asn": 48314,
+        "asn_org": "IP-Projects GmbH & Co. KG"
+    },
+    "185.107.57.66": {
+        "country": "The Netherlands",
+        "city": null,
+        "lat": 52.3824,
+        "lon": 4.8995,
+        "asn": 43350,
+        "asn_org": "NForce Entertainment B.V."
+    },
+    "198.244.229.228": {
+        "country": "United Kingdom",
+        "city": "London",
+        "lat": 51.5081,
+        "lon": -0.1278,
+        "asn": 16276,
+        "asn_org": "OVH SAS"
+    },
+    "185.177.126.118": {
+        "country": "The Netherlands",
+        "city": "Naaldwijk",
+        "lat": 51.9968,
+        "lon": 4.2057,
+        "asn": 49981,
+        "asn_org": "WorldStream B.V."
+    },
+    "45.132.126.26": {
+        "country": "Germany",
+        "city": null,
+        "lat": 51.2993,
+        "lon": 9.491,
+        "asn": 200303,
+        "asn_org": "LUMASERV GmbH"
+    }
+}
